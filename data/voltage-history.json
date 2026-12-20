@@ -516012,33 +516012,9 @@
     "timestamp": "2026-12-20T19:40:46.997Z"
   },
   {
-    "phaseA": 227.2,
-    "phaseB": 227.6,
-    "phaseC": 221.6,
-    "timestamp": "2026-12-20T19:50:44.600Z"
-  },
-  {
-    "phaseA": 228.8,
-    "phaseB": 228.9,
-    "phaseC": 216.9,
-    "timestamp": "2026-12-20T19:55:38.370Z"
-  },
-  {
-    "phaseA": 224,
-    "phaseB": 229.3,
-    "phaseC": 219.6,
-    "timestamp": "2026-12-20T20:01:00.388Z"
-  },
-  {
-    "phaseA": 225.3,
-    "phaseB": 227.4,
-    "phaseC": 221.9,
-    "timestamp": "2026-12-20T20:05:48.917Z"
-  },
-  {
-    "phaseA": 224.5,
-    "phaseB": 229.4,
-    "phaseC": 221.1,
-    "timestamp": "2026-12-20T20:10:45.152Z"
+    "phaseA": 223.5,
+    "phaseB": 228.7,
+    "phaseC": 218.7,
+    "timestamp": "2026-12-20T20:15:01.634Z"
   }
 ]
