@@ -516444,27 +516444,9 @@
     "timestamp": "2026-12-21T03:20:41.357Z"
   },
   {
-    "phaseA": 229.6,
-    "phaseB": 233,
-    "phaseC": 230.1,
-    "timestamp": "2026-12-21T03:30:53.762Z"
-  },
-  {
-    "phaseA": 226.9,
-    "phaseB": 233.9,
-    "phaseC": 231.4,
-    "timestamp": "2026-12-21T03:35:39.183Z"
-  },
-  {
-    "phaseA": 229.6,
-    "phaseB": 233.3,
-    "phaseC": 229.2,
-    "timestamp": "2026-12-21T03:40:38.071Z"
-  },
-  {
-    "phaseA": 228.6,
-    "phaseB": 234.2,
-    "phaseC": 232,
-    "timestamp": "2026-12-21T03:45:44.690Z"
+    "phaseA": 228,
+    "phaseB": 232.4,
+    "phaseC": 227.8,
+    "timestamp": "2026-12-21T03:49:52.979Z"
   }
 ]
